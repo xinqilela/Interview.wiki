@@ -13,18 +13,29 @@
      排序，
      查找，
      递归，
-     KMP
+     KMP，
+     深拷贝，
   3.网络协议：
     tcp/ip协议，
     http协议,
     https协议,
     websocket
   3.设计模式：
-    发布订阅模式
+    发布订阅模式,
+    单例模式，
+    工厂模式，
+    策略模式，
+    组合模式
   4.技术栈：
     react,
     vue   
-  5.html5新特性
-  6.css3新特性
+  5.html：
+     v5新特性，
+     语义化
+  6.css:
+    v3新特性,
+    浮动，
+    position,
+    flex
 二.项目准备
 三.git操作
